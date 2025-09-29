@@ -29,9 +29,6 @@
 | [Tender Document Proposal](https://drive.google.com/file/d/16_RmKBtDhNpgXp95yghXMCpzRlVstp1S/view?usp=sharing)     | See our initial tender document   |
 | [Previous Documentation](https://github.com/COS301-SE-2025/Weather-to-Wear/wiki/Previous-Documentation)     | See our previous documentation  |
 
-  <h1 align="center"> Documentation and Resources </h1>
-
-<div align="center" >
 
 
 # DEMO 3 DOCUMENTATION
